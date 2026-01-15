@@ -1,5 +1,5 @@
 > [!TIP]\
-> All file paths mentioned in this FAQ are relative to your game folder, e.g. `BepInEx/LogOutput.log` = `[game folder]/BepInEx/LogOutput.log`, where `[game folder]` is the path to the folder containing the game's executable (e.g. `Megastore Simulator.exe`).
+> All file paths mentioned in this FAQ are relative to your game folder, e.g. `BepInEx/LogOutput.log` = `[game folder]/BepInEx/LogOutput.log`, where `[game folder]` is the path to the folder containing the game's executable (e.g. `Megastore Simulator Prologue.exe`).
 > 
 > Steam users can find this folder by right-clicking the game in their Steam library and selecting `Manage` -> `Browse local files`.
 
